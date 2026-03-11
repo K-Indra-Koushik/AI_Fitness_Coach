@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+fitness_coach.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Debug files
+debug_*.txt
+debug_*.py
+check_db.py
+
+# Models
+models/*.task
+
+# Logs
+*.log
+
+# Node modules (if frontend exists)
+node_modules/
+package-lock.json
+
+# Environment variables
+.env
